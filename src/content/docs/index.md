@@ -1,29 +1,29 @@
 ---
-title: Bienvenue
-description: Point de départ de la documentation.
+title: Welcome
+description: Starting point for the documentation
 ---
 
-# Documentation en ligne
+# Welcome to the online documentation
+Welcome to this documentation.
 
-Bienvenue dans cette documentation.
+This page is written in **Markdown** and built into a static site using **Astro + Starlight**.
 
-Cette page est écrite en **Markdown** et transformée en site statique par **Astro + Starlight**.
+## Why this architecture?
 
-## Pourquoi cette architecture ?
+- `.md` files are easy to write and version control.
+- Git tracks the history of every change.
+- Astro generates a fast static site.
+- Starlight provides navigation, search, and the documentation interface.
+- GitHub Actions automatically publishes the site to GitHub Pages.
 
-- Les fichiers `.md` sont simples à écrire et versionner.
-- Git garde l'historique de chaque modification.
-- Astro génère un site statique rapide.
-- Starlight fournit la navigation, la recherche et l'interface documentaire.
-- GitHub Actions publie automatiquement le site sur GitHub Pages.
+## Getting started
 
-## Commencer
-
-Consultez :
+Check out:
 
 - [Installation](./guides/installation/)
-- [Écrire en Markdown](./guides/markdown/)
+- [Writing in Markdown](./guides/markdown/)
+- [Testing](./doss/dosstest/)
 
 :::tip
-Pour ajouter une nouvelle page, créez simplement un fichier `.md` dans `src/content/docs/`.
+To add a new page, simply create a `.md` file in `src/content/docs/`.
 :::

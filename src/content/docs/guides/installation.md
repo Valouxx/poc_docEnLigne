@@ -1,47 +1,51 @@
 ---
 title: Installation
-description: Installer et lancer la documentation en local.
+description: Install and run the documentation locally.
 ---
 
 # Installation
 
-## 1. Vérifier Node.js
+## 1. Check Node.js
 
-Le projet utilise une version moderne de Node.js.
+The project uses a modern version of Node.js.
 
 ```bash
 node --version
 npm --version
 ```
 
-## 2. Installer les dépendances
+## 2. Install dependencies
 
-À la racine du projet :
+At the project root:
 
 ```bash
 npm install
 ```
 
-## 3. Lancer le serveur de développement
+## 3. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Astro indique alors l'adresse locale du site.
+Astro will then display the site's local address.
 
-## 4. Vérifier le build de production
+## 4. Check the production build
 
 ```bash
 npm run build
 ```
 
-Puis, si le build est correct :
+Then, if the build is successful:
 
 ```bash
 npm run preview
 ```
 
 :::caution
-Le fichier `astro.config.mjs` contient volontairement `YOUR_GITHUB_USERNAME`. Remplacez cette valeur avant de publier le projet.
+The `astro.config.mjs` file intentionally contains `YOUR_GITHUB_USERNAME`. Replace this value before publishing the project.
 :::
+
+[goto](../sousg/ggg/)
+
+#tests

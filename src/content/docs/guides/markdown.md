@@ -1,65 +1,65 @@
 ---
-title: Écrire en Markdown
-description: Quelques exemples de syntaxe Markdown utilisables dans la documentation.
+title: Writing in Markdown
+description: Some examples of Markdown syntax you can use in your documentation.
 ---
 
-# Écrire en Markdown
+# Writing in Markdown
 
-Starlight permet d'écrire les pages directement en Markdown.
+Starlight lets you write pages directly in Markdown.
 
-## Titres
+## Headings
 
 ```markdown
-# Titre 1
-## Titre 2
-### Titre 3
+# Heading 1
+## Heading 2
+### Heading 3
 ```
 
-## Liens
+## Links
 
 ```markdown
-[Voir l'installation](./installation/)
+[See installation](./installation/)
 ```
 
 ## Code
 
-Les blocs de code bénéficient automatiquement de la coloration syntaxique :
+Code blocks automatically get syntax highlighting:
 
 ```js title="example.js"
-const message = 'Bonjour depuis la documentation !';
+const message = 'Hello from the documentation!';
 
 console.log(message);
 ```
 
-## Listes
+## Lists
 
-- Premier élément
-- Deuxième élément
-- Troisième élément
+- First item
+- Second item
+- Third item
 
 ## Notes
 
-Starlight fournit aussi des encadrés pratiques :
+Starlight also provides handy callout boxes:
 
 :::note
-Ceci est une note.
+This is a note.
 :::
 
 :::tip
-Ceci est un conseil.
+This is a tip.
 :::
 
 :::caution
-Attention à cette étape.
+Pay attention to this step.
 :::
 
 :::danger
-Cette opération peut avoir des conséquences importantes.
+This operation can have significant consequences.
 :::
 
-## Organisation
+## Organization
 
-Une bonne règle consiste à organiser les documents par domaine :
+A good rule of thumb is to organize documents by topic:
 
 ```text
 src/content/docs/
@@ -71,4 +71,4 @@ src/content/docs/
 └── reference/
 ```
 
-La structure des dossiers devient naturellement la structure des URL.
+The folder structure naturally becomes the URL structure.
