@@ -22,8 +22,8 @@ export const locales = {
 };
 
 export default defineConfig({
-  site: 'https://Valouxx.github.io',
-  base: '/poc_docEnLigne',
+  site: 'https://valouxx.github.io',
+  base: '/poc_docenligne',
   integrations: [
     starlight({
       title: {
