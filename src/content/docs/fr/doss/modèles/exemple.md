@@ -1,7 +1,7 @@
 ---
 title: Modèle
 topic:
-date: "{{date}}"
+# date: "{{date}}"
 course:
 tags:
   - studies

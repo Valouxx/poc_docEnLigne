@@ -1,7 +1,7 @@
 ---
 title: Template
 topic:
-date: "{{date}}"
+# date: "{{date}}"
 course:
 tags:
 - studies
