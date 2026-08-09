@@ -37,6 +37,8 @@ console.log(message);
 - Deuxième élément
 - Troisième élément
 
+---
+
 ## Notes
 
 Starlight fournit aussi des encadrés pratiques :
