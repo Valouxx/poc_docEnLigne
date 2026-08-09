@@ -66,7 +66,7 @@ export default defineConfig({
             {
               label: 'Recipes',
               translations: {
-                fr: 'recettes',
+                fr: 'Recettes',
               },
               items: [
                 {
